@@ -1,5 +1,3 @@
-# Descripción del Problema
-
 Una organización cuenta con una infraestructura distribuida compuesta por **nodos heterogéneos**: sensores IoT (temperatura, batería) y equipos de red / servidores (uso de CPU, disco, estado de conectividad). Cada nodo debe reportar periódicamente su estado a un **servidor central**, y notificar de forma inmediata y confiable cualquier evento crítico (falla, umbral superado, pérdida
 de conectividad).
 
