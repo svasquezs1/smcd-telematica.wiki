@@ -10,7 +10,6 @@ Arquitectura y Protocolos — Telemática 2026-2.
 - [[Especificación del Protocolo NMP]]
 - [[Máquinas de Estado]]
 - [[Autenticación]]
-- [[Fase de Desarrollo]]
 
 ## Estado del proyecto
 
